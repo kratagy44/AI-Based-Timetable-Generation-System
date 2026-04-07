@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Timetable Generator — Smart Academic Scheduling</title>
+  <meta name="description" content="AI-powered timetable generation system with constraint satisfaction, conflict resolution, and a premium calendar UI. NEP 2020 compliant." />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet" />
+</head>
+<body>
+  <div id="app">
+    <!-- Ambient background -->
+    <div class="ambient-bg">
+      <div class="ambient-orb ambient-orb--1"></div>
+      <div class="ambient-orb ambient-orb--2"></div>
+      <div class="ambient-orb ambient-orb--3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="header__brand">
+        <div class="header__logo">
+          <span class="material-symbols-rounded">calendar_month</span>
+        </div>
+        <div>
+          <h1 class="header__title">AI Timetable Generator</h1>
+          <p class="header__subtitle">Smart Academic Scheduling System</p>
+        </div>
+      </div>
+      <nav class="header__nav" id="main-nav">
+        <button class="nav-btn active" data-view="dashboard" id="nav-dashboard">
+          <span class="material-symbols-rounded">dashboard</span>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-btn" data-view="configure" id="nav-configure">
+          <span class="material-symbols-rounded">tune</span>
+          <span>Configure</span>
+        </button>
+        <button class="nav-btn" data-view="calendar" id="nav-calendar">
+          <span class="material-symbols-rounded">view_week</span>
+          <span>Calendar</span>
+        </button>
+        <button class="nav-btn" data-view="export" id="nav-export">
+          <span class="material-symbols-rounded">download</span>
+          <span>Export</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main" id="main-content">
+      <!-- Dashboard View -->
+      <section class="view view--active" id="view-dashboard"></section>
+
+      <!-- Configure View -->
+      <section class="view" id="view-configure"></section>
+
+      <!-- Calendar View -->
+      <section class="view" id="view-calendar"></section>
+
+      <!-- Export View -->
+      <section class="view" id="view-export"></section>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
